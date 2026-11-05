@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Halaman Masuk</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+        body { background-color: #f4f6f9; display: flex; justify-content: center; align-items: center; min-height: 100vh; flex-direction: column; }
+        .wireframe-card { background: #fff; border: 2px solid #333; width: 450px; padding: 40px; text-align: center; box-shadow: 4px 4px 0px #333; }
+        .title { font-size: 24px; font-weight: bold; margin-bottom: 5px; }
+        .subtitle { font-size: 13px; color: #666; margin-bottom: 25px; }
+        .form-group { margin-bottom: 15px; text-align: left; }
+        label { display: block; font-size: 12px; font-weight: bold; margin-bottom: 5px; }
+        input[type="text"], input[type="password"] { width: 100%; padding: 10px; border: 1px solid #333; background: #fafafa; }
+        .btn-submit { width: 100%; padding: 10px; background: #333; color: white; border: none; font-weight: bold; cursor: pointer; margin-top: 10px; }
+        .btn-submit:hover { background: #555; }
+        .validation-note { font-size: 11px; color: #888; margin-top: 15px; }
+        .caption { margin-top: 15px; font-weight: bold; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <div class="wireframe-card">
+        <div class="title">Resep EMAK</div>
+        <div class="subtitle">Masuk ke Sistem Pengelolaan Resep</div>
+
+        <form action="dashboard.html" method="GET">
+            <div class="form-group">
+                <label>Username / Email</label>
+                <input type="text" placeholder="Masukkan username" required>
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" placeholder="Masukkan password" required>
+            </div>
+            <button type="submit" class="btn-submit">Masuk</button>
+        </form>
+
+        <div class="validation-note">Pesan validasi: Username dan password wajib diisi.</div>
+    </div>
+
+    <div class="caption">Gambar 1. Wireframe Halaman Masuk</div>
+
+</body>
+</html>

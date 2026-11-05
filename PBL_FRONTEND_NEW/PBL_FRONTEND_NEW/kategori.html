@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Wireframe - CRUD Kategori</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+        body { display: flex; min-height: 100vh; background: #f4f6f9; }
+        
+        .sidebar { width: 220px; background: #fff; border-right: 2px solid #333; padding: 20px 10px; }
+        .brand { font-size: 18px; font-weight: bold; margin-bottom: 25px; padding-left: 10px; }
+        .menu-title { font-size: 11px; font-weight: bold; color: #888; margin: 15px 10px 5px; text-transform: uppercase; }
+        .menu-item { display: block; padding: 10px; color: #333; text-decoration: none; font-size: 14px; border-radius: 4px; margin-bottom: 4px; }
+        .menu-item:hover, .menu-item.active { background: #e2e8f0; font-weight: bold; }
+
+        .main-container { flex: 1; display: flex; flex-direction: column; }
+        .topbar { background: #fff; border-bottom: 2px solid #333; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; }
+        .search-box { width: 350px; padding: 8px; border: 1px solid #333; }
+        .content { padding: 20px; flex: 1; }
+
+        .header-actions { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+        .btn { padding: 8px 15px; border: 2px solid #333; background: #fff; font-weight: bold; cursor: pointer; box-shadow: 2px 2px 0 #333; text-decoration: none; color: #333; font-size: 13px; }
+        .btn-primary { background: #333; color: #fff; }
+
+        table { width: 100%; border-collapse: collapse; text-align: left; font-size: 13px; background: #fff; border: 2px solid #333; }
+        th, td { border: 1px solid #333; padding: 10px; }
+        th { background: #eee; }
+        .action-link { margin-right: 10px; color: #000; font-weight: bold; }
+        
+        .form-card { background: #fff; border: 2px solid #333; padding: 15px; margin-bottom: 20px; width: 400px; }
+        .form-group { margin-bottom: 10px; }
+        .form-group label { display: block; font-size: 12px; margin-bottom: 4px; font-weight: bold; }
+        .form-group input { width: 100%; padding: 6px; border: 1px solid #333; }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="brand">Resep EMAK</div>
+        <a href="dashboard.html" class="menu-item">Dashboard</a>
+        <div class="menu-title">DATA MASTER</div>
+        <a href="kategori.html" class="menu-item active">Kategori (FR 01)</a>
+        <a href="resep.html" class="menu-item">Resep & Detail (FR 02)</a>
+        <a href="favorit.html" class="menu-item">Favorit (FR 06)</a>
+    </div>
+
+    <div class="main-container">
+        <div class="topbar">
+            <input type="text" class="search-box" placeholder="Cari Kategori...">
+            <div>Halo, <b>Sari (Admin)</b></div>
+        </div>
+
+        <div class="content">
+            <div class="header-actions">
+                <h2>Kelola Kategori Resep</h2>
+            </div>
+
+            <!-- Form Tambah Kategori -->
+            <div class="form-card">
+                <h3>+ Tambah Kategori Baru</h3>
+                <form style="margin-top: 10px;">
+                    <div class="form-group">
+                        <label>Nama Kategori</label>
+                        <input type="text" placeholder="Contoh: Makanan Berat">
+                    </div>
+                    <button type="button" class="btn btn-primary">Simpan Kategori</button>
+                </form>
+            </div>
+
+            <!-- Tabel Data Kategori (Tampil, Ubah, Hapus) -->
+            <table>
+                <thead>
+                    <tr>
+                        <th width="50">No</th>
+                        <th>Nama Kategori</th>
+                        <th width="150">Aksi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Makanan Berat</td>
+                        <td>
+                            <a href="#" class="action-link">Edit</a> | 
+                            <a href="#" class="action-link" style="color: red;">Hapus</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Camilan</td>
+                        <td>
+                            <a href="#" class="action-link">Edit</a> | 
+                            <a href="#" class="action-link" style="color: red;">Hapus</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Minuman</td>
+                        <td>
+                            <a href="#" class="action-link">Edit</a> | 
+                            <a href="#" class="action-link" style="color: red;">Hapus</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
